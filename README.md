@@ -1,23 +1,28 @@
 # Izabela Rita
 
-### Business Intelligence | Data Analytics
-*Administration Student · Financial Operations*
+### Business Intelligence | Análise de Dados
+*Estudante de Administração · Operações Financeiras e Crédito*
 
 ---
 
-## 💡 About Me
+## 💡 Sobre mim
 
-Administration student passionate about transforming
-data into insights, optimizing business processes,
-and developing data-driven solutions.
+Estudante de Administração apaixonada por transformar dados em
+informações úteis, otimizar processos e criar soluções orientadas
+por dados.
+
+Vim da área de crédito de uma cooperativa, onde analisei propostas
+de crédito e desenvolvi um dashboard que substituiu o cálculo manual
+mensal de volume de análises e prazo médio. Hoje levo essa experiência
+para a área de dados, com foco em BI e análise de indicadores.
 
 ---
 
-## 🎓 Background
+## 🎓 Formação e experiência
 
-- Administration student at **UNIVESP**
-- Experience in financial operations and credit processes
-- **C-Pro R certified** by ANBIMA
+- Estudante de Administração na **UNIVESP**
+- Experiência em análise de propostas de crédito em cooperativa de crédito
+- Certificação **C-Pro R**, da **ANBIMA**
 
 ---
 
@@ -25,34 +30,47 @@ and developing data-driven solutions.
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+Excel avançado: Power Query, Power Pivot e DAX
 
 ---
 
-## 📊 Areas of Interest
+## 📊 Áreas de interesse
 
 - Business Intelligence
-- Financial Data Analytics
-- Process Automation
-- Data Visualization
-- Performance Indicators
+- Análise de Dados Financeiros e de Crédito
+- Automação de Processos
+- Visualização de Dados
+- Indicadores de Desempenho (KPIs e SLA)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projetos em destaque
 
-Coming soon...
+### [Análise de SLA e KPIs de Crédito](https://github.com/izabela-rita/analise-sla-kpis-credito)
+
+Projeto baseado em um caso real da minha experiência na cooperativa,
+recriado com **dados fictícios**.
+
+- **Problema:** relatório mensal feito manualmente, sem visão clara
+  de prazo de análise e devoluções
+- **Solução:** base de dados padronizada, relatório simples em Excel
+  e dashboard com Power Pivot e DAX
+- **Indicadores:** prazo médio de análise, % de propostas fora do SLA,
+  propostas devolvidas, volume por PA, status e linha de crédito
+- **Ferramentas:** Excel, Power Query, Power Pivot, DAX
+- **Próximo passo:** migração da visualização para o Power BI
 
 ---
 
-## 📚 Currently Learning
+## 📚 Aprendendo atualmente
 
-Developing skills in SQL, Python, Power BI
-and Business Intelligence.
+- Bootcamp de Python e IA aplicados a dados
+- Curso completo de BI, com foco em modelagem de dados (star schema)
+- SQL
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Vamos nos conectar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/izabela-rita/)
