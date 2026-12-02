@@ -45,28 +45,10 @@ Excel avançado: Power Query, Power Pivot e DAX
 
 ---
 
-## 🚀 Projetos em destaque
-
-### [Análise de SLA e KPIs de Crédito](https://github.com/izabela-rita/analise-sla-kpis-credito)
-
-Projeto baseado em um caso real da minha experiência na cooperativa,
-recriado com **dados fictícios**.
-
-- **Problema:** relatório mensal feito manualmente, sem visão clara
-  de prazo de análise e devoluções
-- **Solução:** base de dados padronizada, relatório simples em Excel
-  e dashboard com Power Pivot e DAX
-- **Indicadores:** prazo médio de análise, % de propostas fora do SLA,
-  propostas devolvidas, volume por PA, status e linha de crédito
-- **Ferramentas:** Excel, Power Query, Power Pivot, DAX
-- **Próximo passo:** migração da visualização para o Power BI
-
----
-
 ## 📚 Aprendendo atualmente
 
 - Bootcamp de Python e IA aplicados a dados
-- Curso completo de BI, com foco em modelagem de dados (star schema)
+- Curso completo de BI, com foco em modelagem de dados
 - SQL
 
 ---
