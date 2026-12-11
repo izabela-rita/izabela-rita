@@ -56,3 +56,5 @@ Excel avançado: Power Query, Power Pivot e DAX
 ## 🤝 Vamos nos conectar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/izabela-rita/)
+
+[Portifólio no Notion](https://izabela-rita.notion.site/Izabela-Rita-4286cbbe1f67801ab4fdda3fa12148ec)
